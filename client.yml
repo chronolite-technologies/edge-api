@@ -5716,6 +5716,11 @@ definitions:
                 audience:
                     type: string
                     x-nullable: true
+                authorizeParams:
+                    additionalProperties:
+                        type: string
+                    description: Additional query parameters for the authorize request to the external provider, for example access_type=offline. The client API returns them without authentication and they appear in the browser URL, so they must not contain secrets.
+                    type: object
                 clientId:
                     type: string
                     x-nullable: true

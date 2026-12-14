@@ -37480,6 +37480,14 @@ func init() {
           "type": "string",
           "x-nullable": true
         },
+        "authorizeParams": {
+          "description": "Additional query parameters for the authorize request to the external provider, for example access_type=offline. The client API returns them without authentication and they appear in the browser URL, so they must not contain secrets.",
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "x-nullable": true
+        },
         "certPem": {
           "type": "string",
           "x-nullable": true
@@ -37582,6 +37590,13 @@ func init() {
             "audience": {
               "type": "string"
             },
+            "authorizeParams": {
+              "description": "Additional query parameters for the authorize request to the external provider, for example access_type=offline. The client API returns them without authentication and they appear in the browser URL, so they must not contain secrets.",
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            },
             "certPem": {
               "type": "string",
               "x-nullable": true
@@ -37673,6 +37688,13 @@ func init() {
           "type": "string",
           "x-nullable": true
         },
+        "authorizeParams": {
+          "description": "Additional query parameters for the authorize request to the external provider, for example access_type=offline. The client API returns them without authentication and they appear in the browser URL, so they must not contain secrets.",
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
         "certPem": {
           "type": "string",
           "x-nullable": true
@@ -37761,6 +37783,14 @@ func init() {
       "properties": {
         "audience": {
           "type": "string",
+          "x-nullable": true
+        },
+        "authorizeParams": {
+          "description": "Additional query parameters for the authorize request to the external provider, for example access_type=offline. The client API returns them without authentication and they appear in the browser URL, so they must not contain secrets.",
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
           "x-nullable": true
         },
         "certPem": {
@@ -79571,6 +79601,14 @@ func init() {
           "type": "string",
           "x-nullable": true
         },
+        "authorizeParams": {
+          "description": "Additional query parameters for the authorize request to the external provider, for example access_type=offline. The client API returns them without authentication and they appear in the browser URL, so they must not contain secrets.",
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "x-nullable": true
+        },
         "certPem": {
           "type": "string",
           "x-nullable": true
@@ -79673,6 +79711,13 @@ func init() {
             "audience": {
               "type": "string"
             },
+            "authorizeParams": {
+              "description": "Additional query parameters for the authorize request to the external provider, for example access_type=offline. The client API returns them without authentication and they appear in the browser URL, so they must not contain secrets.",
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            },
             "certPem": {
               "type": "string",
               "x-nullable": true
@@ -79764,6 +79809,13 @@ func init() {
           "type": "string",
           "x-nullable": true
         },
+        "authorizeParams": {
+          "description": "Additional query parameters for the authorize request to the external provider, for example access_type=offline. The client API returns them without authentication and they appear in the browser URL, so they must not contain secrets.",
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
         "certPem": {
           "type": "string",
           "x-nullable": true
@@ -79852,6 +79904,14 @@ func init() {
       "properties": {
         "audience": {
           "type": "string",
+          "x-nullable": true
+        },
+        "authorizeParams": {
+          "description": "Additional query parameters for the authorize request to the external provider, for example access_type=offline. The client API returns them without authentication and they appear in the browser URL, so they must not contain secrets.",
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
           "x-nullable": true
         },
         "certPem": {
